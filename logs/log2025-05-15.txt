@@ -1,0 +1,12 @@
+2025-05-15 10:08:59,570 - BasePage.py:[27] - [INFO] - Moving to an Element newCar_XPATH
+2025-05-15 10:08:59,874 - BasePage.py:[17] - [INFO] - Clicking on an Element findNewCars_XPATH
+2025-05-15 10:09:00,475 - BasePage.py:[17] - [INFO] - Clicking on an Element Bmw_XPATH
+2025-05-15 10:09:17,817 - BasePage.py:[27] - [INFO] - Moving to an Element newCar_XPATH
+2025-05-15 10:09:18,150 - BasePage.py:[17] - [INFO] - Clicking on an Element findNewCars_XPATH
+2025-05-15 10:09:18,959 - BasePage.py:[17] - [INFO] - Clicking on an Element MG_XPATH
+2025-05-15 10:09:34,405 - BasePage.py:[27] - [INFO] - Moving to an Element newCar_XPATH
+2025-05-15 10:09:34,937 - BasePage.py:[17] - [INFO] - Clicking on an Element findNewCars_XPATH
+2025-05-15 10:09:35,664 - BasePage.py:[17] - [INFO] - Clicking on an Element toyota_XPATH
+2025-05-15 10:09:49,682 - BasePage.py:[27] - [INFO] - Moving to an Element newCar_XPATH
+2025-05-15 10:09:50,110 - BasePage.py:[17] - [INFO] - Clicking on an Element findNewCars_XPATH
+2025-05-15 10:09:50,839 - BasePage.py:[17] - [INFO] - Clicking on an Element honda_XPATH

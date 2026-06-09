@@ -1,0 +1,3 @@
+Car brand is MG
+Car Title is MG Cars
+Car prices length is <Locator frame=<Frame name= url='https://www.carwale.com/mg-cars/'> selector='//div/div/div[3]/div/span/span[1]'>
